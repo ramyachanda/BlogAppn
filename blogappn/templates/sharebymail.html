@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+{%extends 'base.html' %}
+{%block title_block %}{{ post.title }}Share post by email{% endblock %}
+{% block content %}
+    {% if sent%}
+        <h2>Email Successfully sent!!!</h2>
+        <p>{{post.title}} was sent by email</p>
+    {% else %}
+     <h3>share post with title{{ post.title }}<br> by Email </h3>
+     <form method="post" align="center">
+     {{ form.as_p }}
+     {% csrf_token %}
+     <input type="submit" name="" class="button" value="send mail">
+     </form>
+    {% endif %}
+{% endblock %}

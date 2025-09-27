@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+{%extends 'base.html' %}
+{%block title_block %}Blog HOmepage{% endblock %}
+{% block content %}
+    <h2>ITs a BLOG</h2>
+    <h2>This is the content page</h2><br>
+    {% for post in post_list %}
+       <a href='{{post.get_absolute_url}}'>{{ post.title }}</a>
+       <p id='date'>{{ post.title }}is published on {{ post.publish }} by {{ post.author|title }}</p>
+        {{ post.body|truncatewords:20|linebreaks }}<br><br>
+    {% endfor %}
+    {% include 'pagination.html' with page=post_list %}
+{% endblock %}

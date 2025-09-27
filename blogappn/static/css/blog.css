@@ -1,0 +1,30 @@
+#date{
+    color :greenyellow;
+    font-style:italic;
+
+}
+h3{
+    font-family:"Times New Roman";
+    color:pink;
+}
+.content{
+    float:left;
+    width:60%;
+    padding:0 0 0 30px;
+
+}
+a{
+    font:caption;
+    color:darkred;
+}
+.sidebar{
+    float:right;
+    width:30%;
+    padding:10px;
+    background:lightgreen;
+    height:100%;
+
+}
+body{
+    background:mediumslateblue;
+}
